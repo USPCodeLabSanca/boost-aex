@@ -13,7 +13,7 @@ import { getMe } from "@/lib/services/userService";
 import { Button } from "./button";
 
 // Banner de aviso de indisponibilidade
-const SHOW_OUTAGE_BANNER = true;
+const SHOW_OUTAGE_BANNER = false;
 const OUTAGE_MESSAGE =
   "No momento, o Sanca Brechó está inacessível fora da rede USP. A equipe já está trabalhando com a STI para resolver o mais cedo possível. Pedimos a sua compreensão.";
 const OUTAGE_MESSAGE_SHORT = "Acesso só pela rede USP no momento. Já estamos resolvendo.";
